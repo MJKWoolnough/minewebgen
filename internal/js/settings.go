@@ -3,10 +3,10 @@ package main
 import (
 	"time"
 
+	"honnef.co/go/js/dom"
 	"vimagination.zapto.org/gopherjs/xdom"
 	"vimagination.zapto.org/gopherjs/xform"
 	"vimagination.zapto.org/gopherjs/xjs"
-	"honnef.co/go/js/dom"
 )
 
 func settingsTab(c dom.Element) {

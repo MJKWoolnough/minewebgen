@@ -8,6 +8,9 @@ import (
 	"strconv"
 	"time"
 
+	"github.com/gopherjs/gopherjs/js"
+	"github.com/gopherjs/websocket"
+	"honnef.co/go/js/dom"
 	"vimagination.zapto.org/byteio"
 	"vimagination.zapto.org/gopherjs/files"
 	"vimagination.zapto.org/gopherjs/mutation"
@@ -17,9 +20,6 @@ import (
 	"vimagination.zapto.org/gopherjs/xform"
 	"vimagination.zapto.org/gopherjs/xjs"
 	"vimagination.zapto.org/minewebgen/internal/data"
-	"github.com/gopherjs/gopherjs/js"
-	"github.com/gopherjs/websocket"
-	"honnef.co/go/js/dom"
 )
 
 func ReadError(r *byteio.StickyLittleEndianReader) error {

@@ -6,11 +6,11 @@ import (
 
 	"honnef.co/go/js/dom"
 
+	"github.com/gopherjs/gopherjs/js"
+	"github.com/gopherjs/websocket"
 	"vimagination.zapto.org/gopherjs/xdom"
 	"vimagination.zapto.org/gopherjs/xjs"
 	"vimagination.zapto.org/minewebgen/internal/data"
-	"github.com/gopherjs/gopherjs/js"
-	"github.com/gopherjs/websocket"
 )
 
 type jRPC struct {

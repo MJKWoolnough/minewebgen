@@ -9,8 +9,8 @@ import (
 
 	"gopkg.in/fsnotify.v1"
 
-	"vimagination.zapto.org/byteio"
 	"golang.org/x/net/websocket"
+	"vimagination.zapto.org/byteio"
 )
 
 type Console struct {

@@ -3,12 +3,12 @@ package main
 import (
 	"fmt"
 
+	"honnef.co/go/js/dom"
 	"vimagination.zapto.org/gopherjs/overlay"
 	"vimagination.zapto.org/gopherjs/tabs"
 	"vimagination.zapto.org/gopherjs/xdom"
 	"vimagination.zapto.org/gopherjs/xjs"
 	"vimagination.zapto.org/minewebgen/internal/data"
-	"honnef.co/go/js/dom"
 )
 
 func GeneratorsTab(c dom.Element) {

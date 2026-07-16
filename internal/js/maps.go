@@ -5,6 +5,7 @@ import (
 	"strconv"
 	"time"
 
+	"honnef.co/go/js/dom"
 	"vimagination.zapto.org/gopherjs/overlay"
 	"vimagination.zapto.org/gopherjs/style"
 	"vimagination.zapto.org/gopherjs/tabs"
@@ -12,7 +13,6 @@ import (
 	"vimagination.zapto.org/gopherjs/xform"
 	"vimagination.zapto.org/gopherjs/xjs"
 	"vimagination.zapto.org/minewebgen/internal/data"
-	"honnef.co/go/js/dom"
 )
 
 func init() {
