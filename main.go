@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/minewebgen"
+package main
 
 import (
 	"flag"
