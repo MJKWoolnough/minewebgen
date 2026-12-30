@@ -1,4 +1,4 @@
-package data // import "vimagination.zapto.org/minewebgen/internal/data"
+package data
 
 import (
 	"image/color"

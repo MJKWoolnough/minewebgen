@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/minewebgen/internal/generator"
+package main
 
 import (
 	"encoding/json"

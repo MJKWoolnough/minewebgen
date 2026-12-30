@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/minewebgen/internal/js"
+package main
 
 import (
 	"honnef.co/go/js/dom"
